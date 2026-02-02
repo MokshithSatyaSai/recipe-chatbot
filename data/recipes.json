@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "title": "Simple Egg Omelette",
+    "ingredients": ["egg", "onion", "salt", "black pepper", "oil"],
+    "instructions": [
+      "Crack the eggs into a bowl and whisk until smooth.",
+      "Finely chop the onion.",
+      "Heat oil in a non-stick pan over medium heat.",
+      "Add chopped onion and sauté until translucent.",
+      "Pour the beaten eggs over the onions.",
+      "Season with salt and black pepper.",
+      "Cook until the bottom is set, then fold and cook for another minute.",
+      "Serve hot." 
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Egg Bhurji (Indian Scrambled Eggs)",
+    "ingredients": ["egg", "onion", "tomato", "green chili", "turmeric", "salt", "oil", "coriander leaves"],
+    "instructions": [
+      "Beat the eggs in a bowl and set aside.",
+      "Finely chop onion, tomato, green chili, and coriander leaves.",
+      "Heat oil in a pan and sauté onion and green chili until soft.",
+      "Add tomato and cook until mushy.",
+      "Stir in turmeric and salt.",
+      "Pour in the beaten eggs and scramble continuously until cooked.",
+      "Garnish with coriander leaves and serve with bread or roti."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Onion Omelette",
+    "ingredients": ["egg", "onion", "green chili", "salt", "oil"],
+    "instructions": [
+      "Beat the eggs in a bowl.",
+      "Add finely chopped onion, green chili, and salt.",
+      "Heat oil in a pan over medium heat.",
+      "Pour in the egg mixture and spread evenly.",
+      "Cook until set on one side, then flip and cook the other side.",
+      "Serve warm with toast." 
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Egg Fried Rice",
+    "ingredients": ["egg", "cooked rice", "onion", "carrot", "peas", "soy sauce", "salt", "oil"],
+    "instructions": [
+      "Beat the eggs and scramble them in a hot oiled pan, then set aside.",
+      "In the same pan, heat more oil and sauté chopped onion, carrot, and peas.",
+      "Add cooked rice and stir-fry over high heat.",
+      "Pour in soy sauce and add salt if needed.",
+      "Mix in the scrambled eggs.",
+      "Stir-fry for another 2–3 minutes and serve hot." 
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Caramelized Onion Pasta",
+    "ingredients": ["onion", "pasta", "garlic", "olive oil", "butter", "salt", "black pepper", "parmesan"],
+    "instructions": [
+      "Cook pasta according to package instructions and reserve some pasta water.",
+      "Thinly slice the onions.",
+      "Heat olive oil and butter in a pan over low-medium heat.",
+      "Add onions and cook slowly until golden and caramelized.",
+      "Add minced garlic and cook for 1–2 minutes.",
+      "Toss in cooked pasta with a splash of pasta water.",
+      "Season with salt and black pepper.",
+      "Top with grated parmesan and serve." 
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Egg Salad Sandwich",
+    "ingredients": ["egg", "mayonnaise", "mustard", "salt", "black pepper", "bread", "lettuce"],
+    "instructions": [
+      "Boil the eggs until hard-boiled, then cool and peel.",
+      "Roughly chop the eggs and place in a bowl.",
+      "Mix with mayonnaise, mustard, salt, and black pepper.",
+      "Place lettuce on bread slices and spoon the egg mixture on top.",
+      "Close the sandwich, slice, and serve." 
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Onion Pakora (Fritters)",
+    "ingredients": ["onion", "gram flour", "chili powder", "turmeric", "salt", "water", "oil"],
+    "instructions": [
+      "Thinly slice the onions.",
+      "In a bowl, mix gram flour, chili powder, turmeric, and salt.",
+      "Add sliced onions and enough water to form a thick batter.",
+      "Heat oil in a deep pan.",
+      "Drop spoonfuls of batter into hot oil and fry until golden brown.",
+      "Drain on paper towels and serve with chutney." 
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Tomato Onion Curry",
+    "ingredients": ["onion", "tomato", "garlic", "ginger", "turmeric", "chili powder", "cumin", "salt", "oil"],
+    "instructions": [
+      "Finely chop onion, tomato, garlic, and ginger.",
+      "Heat oil in a pan and sauté onion until golden.",
+      "Add garlic and ginger and cook until fragrant.",
+      "Stir in tomatoes and cook until soft.",
+      "Add turmeric, chili powder, cumin, and salt.",
+      "Cook until oil separates and serve with rice or roti." 
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Veggie Omelette",
+    "ingredients": ["egg", "onion", "bell pepper", "spinach", "salt", "black pepper", "oil"],
+    "instructions": [
+      "Beat the eggs in a bowl with salt and pepper.",
+      "Chop onion, bell pepper, and spinach.",
+      "Sauté vegetables in a little oil until softened.",
+      "Pour eggs over the vegetables and cook until set.",
+      "Fold and serve warm." 
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Shakshuka (Eggs in Tomato Sauce)",
+    "ingredients": ["egg", "onion", "tomato", "garlic", "bell pepper", "paprika", "cumin", "salt", "oil"],
+    "instructions": [
+      "Chop onion, tomato, bell pepper, and garlic.",
+      "Sauté onion and bell pepper in oil until soft.",
+      "Add garlic, paprika, and cumin and cook for a minute.",
+      "Stir in tomatoes and cook into a thick sauce.",
+      "Make small wells in the sauce and crack eggs into them.",
+      "Cover and cook until eggs are set to your liking.",
+      "Serve with crusty bread." 
+    ]
+  }
+]
